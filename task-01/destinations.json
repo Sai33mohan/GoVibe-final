@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Dubai",
+    "thumbnail": "dubai2.avif",
+    "image": "dubai-dest.avif",
+    "tagline": "Where luxury meets adventure",
+    "description": "Dubai is a city of superlatives — home to the world’s tallest building, luxurious resorts, vibrant souks, and exciting desert safaris.",
+    "activities": ["Burj Khalifa Visit", "Desert Safari", "Dhow Cruise Dinner", "Dubai Mall Shopping"],
+    "weatherCity": "Dubai"
+  },
+  {
+    "name": "Bali",
+    "thumbnail": "bali2.avif",
+    "image": "bali-dest.avif",
+    "tagline": "Island of Gods & Serenity",
+    "description": "Bali offers rice terraces, temples, tropical beaches, and a deep cultural heritage, making it the ultimate paradise for both adventure seekers and peace lovers.",
+    "activities": ["Uluwatu Temple Sunset", "Snorkeling in Nusa Penida", "Balinese Spa", "Mount Batur Trek"],
+    "weatherCity": "Denpasar"
+  },
+  {
+    "name": "Switzerland",
+    "thumbnail": "swis.avif",
+    "image": "switzerland-dest.avif",
+    "tagline": "The land of Alps & Chocolates",
+    "description": "Snowy mountains, scenic lakes, chocolate factories, and picturesque villages make Switzerland a fairy-tale destination for travelers.",
+    "activities": ["Jungfrau Train Ride", "Lake Geneva Cruise", "Skiing in the Alps", "Chocolate Tasting"],
+    "weatherCity": "Zurich"
+  },
+  {
+    "name": "Goa",
+    "thumbnail": "goa.avif",
+    "image": "goa-dest.avif",
+    "tagline": "India’s Party Capital",
+    "description": "Goa is a vibrant blend of beaches, nightlife, Portuguese heritage, and tropical vibes — perfect for relaxation and adventure.",
+    "activities": ["Water Sports", "Baga Beach Party", "Spice Plantation Tour", "Old Goa Churches"],
+    "weatherCity": "Goa"
+  }
+]
